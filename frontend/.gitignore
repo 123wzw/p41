@@ -1,0 +1,5 @@
+node_modules/
+dist/
+src/stego-wasm/
+*.log
+.DS_Store
